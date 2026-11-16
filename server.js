@@ -25,7 +25,7 @@ http
     }
     response.writeHead(200, { "content-type": "text/html" });
     response.end(
-      `<!doctype html><title>meshbay e2e</title><h1>hello from meshbay e2e v8 node-owner port=${port}</h1>`,
+      `<!doctype html><title>meshbay e2e</title><h1>hello from meshbay e2e v9 node-owner port=${port}</h1>`,
     );
   })
   .listen(port, "0.0.0.0", () => console.log(`listening on ${port}`));
